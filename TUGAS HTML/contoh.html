@@ -1,0 +1,42 @@
+ <h1>Formulir Pendaftaran</h1> 
+    <form action="/submit-form" method="post"> 
+        <label for="nama">Nama Lengkap:</label><br> 
+        <input type="text" id="nama" name="nama" placeholder="Masukkan nama 
+Anda"><br><br> 
+ 
+        <label for="email">Email:</label><br> 
+PEMROGRAMAN WEB (2025) 7 
+ 
+        <input type="email" id="email" name="email" 
+placeholder="contoh@domain.com"><br><br> 
+ 
+        <label for="pesan">Pesan Anda:</label><br> 
+        <textarea id="pesan" name="pesan" rows="4" cols="50" placeholder="Tulis pesan 
+Anda di sini"></textarea><br><br> 
+ 
+        <label for="gender">Jenis Kelamin:</label><br> 
+        <input type="radio" id="pria" name="gender" value="pria"> 
+        <label for="pria">Pria</label><br> 
+        <input type="radio" id="wanita" name="gender" value="wanita"> 
+        <label for="wanita">Wanita</label><br><br> 
+ 
+        <label for="minat">Minat:</label><br> 
+        <input type="checkbox" id="coding" name="minat[]" value="coding"> 
+        <label for="coding">Coding</label><br> 
+        <input type="checkbox" id="desain" name="minat[]" value="desain"> 
+        <label for="desain">Desain</label><br> 
+        <input type="checkbox" id="menulis" name="minat[]" value="menulis"> 
+        <label for="menulis">Menulis</label><br><br> 
+ 
+        <label for="prodi">Program Studi:</label><br> 
+        <select id="prodi" name="prodi"> 
+            <option value="">--Pilih Prodi--</option> 
+            <option value="rpl">Rekayasa Perangkat Lunak</option> 
+            <option value="tkj">Teknik Komputer Jaringan</option> 
+            <option value="mm">Multimedia</option> 
+        </select><br><br> 
+ 
+        <input type="submit" value="Daftar"> 
+    </form> 
+</body> 
+</html> 

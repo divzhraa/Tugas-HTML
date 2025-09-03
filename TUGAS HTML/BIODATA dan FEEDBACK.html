@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata dan Formulir</title>
+</head>
+<body>
+    <h1>Biodata Saya</h1>
+    <table border="1" cellpadding="10" cellspacing="0"> <thead> 
+        <!--baris nama-->  
+           <tr>  
+                <th bgcolor="#ffc0cb"><font color="white">Nama</font></th>
+                <td>Diva Arifatus Azzahra</td>
+            </tr>
+        <!--baris tempat/tanggal lahir--> 
+           <tr>
+                <th bgcolor="#ffc0cb"><font color="white">Tempat/Tanggal Lahir</font></th>
+                <td>Nganjuk, 27 Desember 2008</td>
+           </tr>
+        <!--baris alamat-->
+           <tr>
+                <th bgcolor="#ffc0cb"><font color="white">Alamat</font></th>
+                <td>Ds. Tiripan Dsn. Sudimoro Rt/Rw. 05/05 Kec. Berbek</td>
+           </tr>
+        <!--baris no.tlp-->
+           <tr>
+                <th bgcolor="#ffc0cb"><font color="white">No. Telepon</font></th>
+                <td>+62 856-0453-5274</td>
+           </tr>
+        <!--baris email-->
+           <tr>
+               <th bgcolor="#ffc0cb"><font color="white">Email</font></th>
+               <td>divzhra.7@gmail.com</td>
+           </tr>
+        <!--baris hobi-->
+           <tr>
+               <th bgcolor="#ffc0cb"><font color="white">Hobi</font></th>
+               <td><ul>
+                <li>Menari</li>
+                <li>Badminton</li>
+                <li>Nonton Film</li>
+               </td>
+           </tr>
+    </table>
+    
+
+    <!--membuat formulir-->
+    <h1>Formulir Feedback</h1> 
+    <form action="/submit-form" method="post"> 
+    <!--nama-->
+        <label for="nama">Nama Lengkap:</label><br> 
+        <input type="text" id="nama" name="nama"
+         placeholder="Masukkan nama Anda"><br><br> 
+   <!--Alamat-->
+        <label for="Alamat">Alamat:</label><br> 
+        <input type="text" id="alamat" name="alamat" 
+         placeholder="Sesuai Dengan KK"><br><br>
+     <!--no.telpon-->
+        <label for="no. telpon">No. Telpon:</label><br> 
+        <input type="text" id="no. telpon" name="no. telpon" 
+         placeholder="Masukkan No. Telpon Anda"><br><br>  
+    <!--email-->
+        <label for="email">Email:</label><br>  
+        <input type="email" id="email" name="email" 
+         placeholder="contoh@domain.com"><br><br>
+    <!--komentar/saran anda-->
+        <label for="pesan">Komentar/Saran Anda:</label><br> 
+        <textarea id="pesan" name="pesan" rows="4" cols="50" 
+        placeholder="Tulis saran Anda di sini"></textarea><br><br> 
+
+    <!--tombol radio-->
+        <label for="gender">Apakah Anda puas dengan materi ini?</label><br> 
+        <input type="radio" id="iya" name="kebenaran" value="Iya"> 
+        <label for="iya">Iya</label><br> 
+        <input type="radio" id="tidak" name="kebenaran" value="Tidak"> 
+        <label for="tidak">Tidak</label><br><br> 
+
+    <!--tombol checkboat-->
+        <label for="minat">Topik yang ingin dipelajari selanjutnya:</label><br> 
+        <input type="checkbox" id="coding web" name="minat[]" value="coding web"> 
+        <label for="coding web">Pemrograman Website</label><br> 
+        <input type="checkbox" id="coding game" name="minat[]" value="coding game"> 
+        <label for="coding game">Pemrograman Game</label><br> 
+        <input type="checkbox" id="desain" name="minat[]" value="desain"> 
+        <label for="desain">Desain</label><br> 
+         
+      
+          <input type="kirim feedback" value="Kirim Feedback"> 
+    </form> 
+</body> 
+</html> 
+
+
+</body>
+</html>
